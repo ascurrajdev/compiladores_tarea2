@@ -1,0 +1,10 @@
+{
+   "personas": [
+      {
+         "ci": 1234567
+         "nombre": "Julio Perez",
+         "casado": falso,
+         "hijos": [
+      }
+   ]
+}
